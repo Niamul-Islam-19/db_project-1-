@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Fields | Smart Crop Tracking System</title>
+<link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+<link rel="stylesheet" href="../css/style.css?v=7">
+</head>
+<body class="dash" data-page="fields">
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol><symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.31"/><path d="M14 9.3V2"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol><symbol id="i-package" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol></svg>
+<div class="dashboard-layout">
+  <aside class="sidebar">
+      <div class="brand-dash"><span class="mark">🌱</span> Smart Crop</div>
+      <nav class="side-nav">
+          <a class="side-link" href="dashboard.html"><svg class="ico"><use href="#i-chart"/></svg><span>Dashboard</span></a>
+          <a class="side-link active" href="fields.html"><svg class="ico"><use href="#i-pin"/></svg><span>My Fields</span></a>
+          <a class="side-link" href="recommendation.html"><svg class="ico"><use href="#i-sprout"/></svg><span>Recommendation</span></a>
+          <a class="side-link" href="journeys.html"><svg class="ico"><use href="#i-clipboard"/></svg><span>Crop Journeys</span></a>
+          <a class="side-link" href="activities.html"><svg class="ico"><use href="#i-activity"/></svg><span>Activities</span></a>
+          <a class="side-link" href="irrigation.html"><svg class="ico"><use href="#i-droplet"/></svg><span>Irrigation</span></a>
+          <a class="side-link" href="fertilizer.html"><svg class="ico"><use href="#i-flask"/></svg><span>Fertilizer</span></a>
+          <a class="side-link" href="health.html"><svg class="ico"><use href="#i-heart"/></svg><span>Crop Health</span></a>
+          <a class="side-link" href="expenses.html"><svg class="ico"><use href="#i-banknote"/></svg><span>Expenses</span></a>
+          <a class="side-link" href="harvest.html"><svg class="ico"><use href="#i-package"/></svg><span>Harvest</span></a>
+          <a class="side-link" href="sales.html"><svg class="ico"><use href="#i-trend"/></svg><span>Sales</span></a>
+          <a class="side-link" href="reports.html"><svg class="ico"><use href="#i-target"/></svg><span>Reports</span></a>
+          <a class="side-link" href="blog_submit.html"><svg class="ico"><use href="#i-book"/></svg><span>Community Blog</span></a>
+      </nav>
+      <div class="side-foot">
+        <a class="side-link" href="../index.html"><svg class="ico"><use href="#i-arrow"/></svg><span>Exit to site</span></a>
+      </div>
+    </aside>
+  <main class="main">
+    <div class="topbar">
+        <div class="topbar-search"><svg class="ico" width="16" height="16"><use href="#i-send"/></svg><span>Search fields, crops, records&hellip;</span></div>
+        <div class="topbar-right">
+          <div class="topbar-bell"><svg class="ico" width="18" height="18"><use href="#i-mail"/></svg><span class="dot"></span></div>
+          <div class="who"><div class="avatar">RU</div><div><div class="name">Rahim Uddin</div><div class="role">Farmer account</div></div></div>
+        </div>
+      </div>
+    <div class="main-content">
+      
+      
+<div class="page-head">
+  <div><h2>My Fields</h2><p>All the land you have registered in the system.</p></div>
+  <a class="btn" href="add_field.html">+ Add Field</a>
+</div>
+<div class="cards">
+  <div class="card field-card">
+    <div class="field-photo"><svg class="ico"><use href="#i-pin"/></svg></div>
+    <h3>North Field</h3>
+    <div class="field-meta"><span>2.5 Acres</span><span>Rangpur</span><span>Loamy soil</span><span>Irrigation: Available</span></div>
+    <div class="field-actions"><a class="btn sm outline" href="recommendation.html">Get recommendation</a><a class="btn sm" href="journeys.html">View journeys</a></div>
+  </div>
+  <div class="card field-card">
+    <div class="field-photo"><svg class="ico"><use href="#i-pin"/></svg></div>
+    <h3>South Field</h3>
+    <div class="field-meta"><span>1.8 Acres</span><span>Dinajpur</span><span>Clay soil</span><span>Irrigation: Available</span></div>
+    <div class="field-actions"><a class="btn sm outline" href="recommendation.html">Get recommendation</a><a class="btn sm" href="journeys.html">View journeys</a></div>
+  </div>
+  <div class="card field-card">
+    <div class="field-photo"><svg class="ico"><use href="#i-pin"/></svg></div>
+    <h3>River Plot</h3>
+    <div class="field-meta"><span>1.2 Acres</span><span>Kishoreganj</span><span>Sandy soil</span><span>Irrigation: Not available</span></div>
+    <div class="field-actions"><a class="btn sm outline" href="recommendation.html">Get recommendation</a><a class="btn sm" href="journeys.html">View journeys</a></div>
+  </div>
+  
+</div>
+
+    </div>
+  </main>
+</div>
+<script src="../js/app.js?v=7"></script>
+</body>
+</html>

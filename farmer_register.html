@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register | Smart Crop</title>
+<meta name="description" content="Create a Smart Crop farmer account to add your fields and compare crops before you plant.">
+<meta name="theme-color" content="#0d3320">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site">
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol><symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.31"/><path d="M14 9.3V2"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol><symbol id="i-package" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="images/logo.png" alt="" width="42" height="42" onerror="this.onerror=null;this.src='images/logo.svg'">
+      <span class="brand-text"><strong>Smart Crop</strong><small>Tracking System</small></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-burger"><span></span></label>
+    <div class="nav-menu">
+      <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="features.html">Features</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="button button--outline button--sm" href="farmer_login.html">Login</a>
+        <a class="button button--primary button--sm" href="farmer_register.html" aria-current="page">Register</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="main">
+
+<section class="auth">
+  <div class="container">
+    <div class="auth-card">
+      <div class="auth-side">
+        <h2>Start your first crop journey</h2>
+        <p>Create a farmer account to add your fields and compare crops before you plant.</p>
+        <ul class="checks">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Add your fields</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Get a crop recommendation</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Track expenses and profit</span></li>
+        </ul>
+      </div>
+      <div class="auth-form">
+        <h1>Register</h1>
+        <p>Tell us a little about yourself.</p>
+        <p class="form-error" id="serverError" role="alert"></p>
+        <form action="backend/register.php" method="post" id="registerForm" novalidate>
+          <label for="r-name">Full name</label>
+          <input id="r-name" name="full_name" autocomplete="name" required>
+          <label for="r-email">Email</label>
+          <input id="r-email" name="email" type="email" autocomplete="email" required>
+          <label for="r-phone">Phone</label>
+          <input id="r-phone" name="phone" type="tel" placeholder="01XXXXXXXXX" pattern="^01[0-9]{9}$" autocomplete="tel" required>
+          <label for="r-address">Address</label>
+          <input id="r-address" name="address" autocomplete="street-address" required>
+          <label for="r-pass">Password</label>
+          <div class="pw-field">
+            <input id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            <button type="button" class="pw-toggle" data-target="r-pass" aria-label="Show password">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <div class="pw-rules" id="pwRules">
+            <span data-rule="len">8+ characters</span>
+            <span data-rule="upper">1 uppercase</span>
+            <span data-rule="lower">1 lowercase</span>
+            <span data-rule="num">1 number</span>
+            <span data-rule="special">1 special character</span>
+          </div>
+          <label for="r-pass2">Confirm password</label>
+          <div class="pw-field">
+            <input id="r-pass2" name="confirm_password" type="password" autocomplete="new-password" required>
+            <button type="button" class="pw-toggle" data-target="r-pass2" aria-label="Show password">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="button button--primary" type="submit">Create account</button>
+        </form>
+        <p class="auth-alt">Already registered? <a href="farmer_login.html">Log in</a></p>
+        <script>
+        (function(){
+          document.querySelectorAll('.pw-toggle').forEach(function(btn){
+            btn.addEventListener('click',function(){
+              var inp=document.getElementById(btn.getAttribute('data-target'));
+              var show = inp.type==='password';
+              inp.type = show ? 'text' : 'password';
+              btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+            });
+          });
+        })();
+        (function(){
+          var q=new URLSearchParams(window.location.search), e=q.get('error');
+          if(e){ document.getElementById('serverError').textContent = e; }
+        })();
+        (function(){
+          var pass=document.getElementById('r-pass'), rules=document.getElementById('pwRules').querySelectorAll('span');
+          var tests={len:function(v){return v.length>=8}, upper:function(v){return /[A-Z]/.test(v)}, lower:function(v){return /[a-z]/.test(v)}, num:function(v){return /[0-9]/.test(v)}, special:function(v){return /[^A-Za-z0-9]/.test(v)}};
+          pass.addEventListener('input',function(){
+            rules.forEach(function(el){var ok=tests[el.getAttribute('data-rule')](pass.value); el.classList.toggle('ok',ok);});
+          });
+          document.getElementById('registerForm').addEventListener('submit',function(e){
+            var err=document.getElementById('formError'); err.textContent='';
+            var v=pass.value, v2=document.getElementById('r-pass2').value;
+            var strongEnough = tests.len(v)&&tests.upper(v)&&tests.lower(v)&&tests.num(v)&&tests.special(v);
+            if(!strongEnough){ e.preventDefault(); err.textContent='Password must be at least 8 characters and include an uppercase letter, a lowercase letter, a number and a special character.'; return; }
+            if(v!==v2){ e.preventDefault(); err.textContent='Passwords do not match.'; }
+          });
+        })();
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-col">
+      <div class="footer-brand"><img src="images/logo.png" alt="" width="52" height="52" onerror="this.onerror=null;this.src='images/logo.svg'"><div><h3>Smart Crop</h3><span>Tracking System</span></div></div>
+      <p class="footer-about">Helping farmers make smarter crop decisions through field information, crop journey tracking and profitability analysis.</p>
+    </div>
+    <div class="footer-col footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="features.html">Features</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="farmer_login.html">Login</a>
+      <a href="farmer_register.html">Register</a>
+    </div>
+    <div class="footer-col footer-links">
+      <h4>System Features</h4>
+      <a href="dashboard/recommendation.html">Crop Recommendation</a>
+      <a href="dashboard/journeys.html">Crop Journey</a>
+      <a href="dashboard/expenses.html">Expense Management</a>
+      <a href="dashboard/harvest.html">Harvest &amp; Sales</a>
+      <a href="dashboard/reports.html">Profit Reports</a>
+      <a href="dashboard/dashboard.html">Farmer Dashboard</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Bangladesh</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:support@smartcrop.com">support@smartcrop.com</a></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>+880 1XXX-XXXXXX</span></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="YouTube">&#9654;</a>
+        <a href="#" aria-label="Instagram">&#9678;</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>&copy; 2026 Smart Crop Tracking System. All rights reserved.</span>
+    <span class="footer-tag">Grow Today &bull; Prosper Tomorrow</span>
+  </div>
+</footer>
+</body>
+</html>
